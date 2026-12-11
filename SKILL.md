@@ -5,7 +5,9 @@ description: >-
   analytics dashboards. Use this skill when the user wants to design, build, or
   restyle a frontend UI using this translucent frosted-glass, ambient-glow,
   inset-canvas Bento aesthetic with light/dark modes, multi-accent themes,
-  tabular monospace KPIs, and glassmorphic data visualizations.
+  tabular monospace KPIs, glassmorphic data visualizations, command palettes,
+  settings rows, and inline status. Do not use it for marketing pages or a
+  different visual language.
 ---
 
 # Raycast / Bento Glassmorphic UI Design System
@@ -53,7 +55,9 @@ This skill codifies the frontend design language extracted from **Token Usage Tr
      - **Glass Panels & Tables** (`.panel`, `.table-wrap`, `.data-table`) with sticky solid headers, right-aligned tabular numerals, and `.fresh` live-row indicators.
      - **Charts & Heatmaps**: ECharts using `BENTO_PALETTE`, frosted `glassTooltip(isDark)`, and `vLinear` area/bar gradients; 5-step theme-synced heatmaps (`lv-0`..`lv-4`).
      - **Overlays**: Blurred-backdrop right slide-out drawer (`.drawer-panel`), rounded modal (`.modal-panel`), top-right floating toast (`.toast-float`), and shimmer skeletons (`.skeleton`).
+   - For a command palette, settings rows, menus, inline banners, empty states, or monospace log wells, read [surfaces.md](./references/surfaces.md). Keep the existing radii, blur, type scale, and three accents.
 4. **Verify Visual Consistency**
    - Check both `data-theme="light"` and `data-theme="dark"` across all three `data-accent` presets.
    - Verify no hardcoded light/dark colors leak into panels, tooltips, or charts.
    - Confirm all numbers in cards and tables use monospace + `tabular-nums`, and layout collapses cleanly below `1040px` / `860px`.
+   - Honor `prefers-reduced-motion` and keep `:focus-visible` on the accent focus ring. Do not add a fourth accent, a larger display size, filled icons, or blur past the ambient orbs.

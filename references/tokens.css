@@ -55,6 +55,20 @@
   --hm-3: #6366f1;
   --hm-4: #4338ca;
 
+  /* Locked geometry and motion. Inherited by dark mode. */
+  --radius-mark: 6px;
+  --radius-control: 9px;
+  --radius-nav: 10px;
+  --radius-panel: 14px;
+  --radius-canvas: 16px;
+  --radius-overlay: 18px;
+  --blur-panel: 16px;
+  --blur-orb: 18px;
+  --dur-fast: 0.15s;
+  --dur-overlay: 0.2s;
+  --ease-overlay: cubic-bezier(0.16, 1, 0.3, 1);
+  --focus-ring: 0 0 0 3px var(--accent-weak);
+
   /* Custom Select Chevron */
   --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
 
@@ -212,4 +226,30 @@
 }
 ::-webkit-scrollbar-thumb:hover {
   background: color-mix(in srgb, var(--fg-muted) 45%, transparent);
+}
+
+/* Explicit dark already overrides accents above. This covers system dark
+   (data-theme unset) so emerald/violet do not keep the light heatmap. */
+@media (prefers-color-scheme: dark) {
+  :root[data-accent='emerald']:not([data-theme='light']) {
+    --accent-fg: #34d399;
+    --accent-weak: rgba(16, 185, 129, 0.17);
+    --glow-1: rgba(16, 185, 129, 0.2);
+    --glow-2: rgba(6, 182, 212, 0.14);
+    --hm-1: #064e3b;
+    --hm-2: #047857;
+    --hm-3: #10b981;
+    --hm-4: #34d399;
+  }
+  :root[data-accent='violet']:not([data-theme='light']) {
+    --accent: #a855f7;
+    --accent-fg: #c084fc;
+    --accent-weak: rgba(168, 85, 247, 0.17);
+    --glow-1: rgba(168, 85, 247, 0.21);
+    --glow-2: rgba(236, 72, 153, 0.14);
+    --hm-1: #3b0764;
+    --hm-2: #6b21a8;
+    --hm-3: #9333ea;
+    --hm-4: #c084fc;
+  }
 }

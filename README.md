@@ -11,6 +11,7 @@
 | `SKILL.md` | 设计原则、双轴主题、落地流程 |
 | `references/tokens.css` | 完整 CSS 变量：表面、文字、边框、阴影、状态色、三套强调色、热力图色阶 |
 | `references/components.md` | 外壳、面板、控件、图表、表格和浮层的具体规格 |
+| `references/surfaces.md` | 命令面板、设置行、菜单、状态条、空状态和等宽日志槽 |
 
 ## 作为 Codex 技能安装
 
@@ -68,7 +69,7 @@ Codex 读取 `SKILL.md` 开头的 `name` 和 `description`。装好后可以直�
             └── .page  max-width: 1380px
 ```
 
-常用模块在 `references/components.md`：吸顶玻璃筛选条、不对称 Bento KPI、玻璃面板和表格、ECharts 玻璃 tooltip、行内 sparkline、五级热力图、右侧抽屉、圆角弹窗、右上角 toast、骨架屏。
+常用模块在 `references/components.md`：吸顶玻璃筛选条、不对称 Bento KPI、玻璃面板和表格、ECharts 玻璃 tooltip、行内 sparkline、五级热力图、右侧抽屉、圆角弹窗、右上角 toast、骨架屏。命令面板、设置行、菜单、状态条和日志槽在 `references/surfaces.md`，沿用同一套圆角、模糊和三套强调色。
 
 布局在 `1040px` 和 `860px` 两档收起。交付前分别看一遍浅色和深色，三套强调色都要过一遍。
 
